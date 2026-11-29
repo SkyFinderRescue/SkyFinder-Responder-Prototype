@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-29T02:03:34Z",
+  "generated_at_utc": "2026-11-29T10:21:29Z",
   "operational_use": false,
   "scope": "Santa Barbara / U.S. West Coast research prototype",
   "query_point": {
@@ -25,18 +25,18 @@
     "query_url": "https://www.ndbc.noaa.gov/data/realtime2/46053.txt",
     "usable": true,
     "quality": "CURRENT",
-    "observation_time_utc": "2026-11-29T01:30:00Z",
-    "age_hours": 0.5596566205555555,
-    "wind_from_deg_true": 120.0,
-    "wind_speed_mps": 1.0,
-    "wind_speed_kts": 1.9438444924406049,
-    "wind_speed_mph": 2.2369362920544,
-    "wave_observation_time_utc": "2026-11-29T01:20:00Z",
-    "wave_age_hours": 0.7263232911111112,
-    "wave_height_ft": 6.5616797900262,
-    "dominant_period_sec": 14.0,
-    "average_period_sec": 10.3,
-    "mean_wave_direction_deg_true": 278.0
+    "observation_time_utc": "2026-11-29T09:40:00Z",
+    "age_hours": 0.6914980469444444,
+    "wind_from_deg_true": 110.0,
+    "wind_speed_mps": 3.0,
+    "wind_speed_kts": 5.831533477321814,
+    "wind_speed_mph": 6.710808876163199,
+    "wave_observation_time_utc": "2026-11-29T09:20:00Z",
+    "wave_age_hours": 1.0248313836111111,
+    "wave_height_ft": 3.60892388451441,
+    "dominant_period_sec": 13.0,
+    "average_period_sec": 9.4,
+    "mean_wave_direction_deg_true": 264.0
   },
   "sources": {
     "hf_radar": {
