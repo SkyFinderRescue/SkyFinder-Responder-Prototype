@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-30T01:19:56Z",
+  "generated_at_utc": "2026-11-30T10:37:03Z",
   "operational_use": false,
   "scope": "Santa Barbara / U.S. West Coast research prototype",
   "query_point": {
@@ -14,17 +14,17 @@
     "catalog_url": "https://dods.ndbc.noaa.gov/thredds/catalog/hfradar.html?dataset=hfradar_uswc_2km",
     "usable": true,
     "quality": "CURRENT",
-    "observation_time_utc": "2026-11-29T22:00:00Z",
-    "age_hours": 3.3323283138888886,
+    "observation_time_utc": "2026-11-30T08:00:00Z",
+    "age_hours": 2.6175229499999997,
     "grid_lat": 34.24156,
     "grid_lon": -119.84499,
-    "u_mps": -0.22,
-    "v_mps": -0.11,
-    "speed_kts": 0.4781225265064345,
-    "toward_deg_true": 243.43494882292202,
-    "number_of_sites": 6,
-    "number_of_radials": 72,
-    "hdop": 0.24
+    "u_mps": -0.11,
+    "v_mps": -0.06,
+    "speed_kts": 0.24356301679325057,
+    "toward_deg_true": 241.3895403340348,
+    "number_of_sites": 5,
+    "number_of_radials": 59,
+    "hdop": 0.27
   },
   "wind_wave": {
     "provider": "NOAA National Data Buoy Center",
@@ -36,18 +36,18 @@
     "query_url": "https://www.ndbc.noaa.gov/data/realtime2/46053.txt",
     "usable": true,
     "quality": "CURRENT",
-    "observation_time_utc": "2026-11-30T00:50:00Z",
-    "age_hours": 0.49905645083333333,
-    "wind_from_deg_true": 270.0,
+    "observation_time_utc": "2026-11-30T10:00:00Z",
+    "age_hours": 0.6175942727777778,
+    "wind_from_deg_true": 90.0,
     "wind_speed_mps": 4.0,
     "wind_speed_kts": 7.7753779697624195,
     "wind_speed_mph": 8.9477451682176,
-    "wave_observation_time_utc": "2026-11-30T00:50:00Z",
-    "wave_age_hours": 0.4990564533333333,
-    "wave_height_ft": 3.2808398950131,
-    "dominant_period_sec": 12.0,
+    "wave_observation_time_utc": "2026-11-30T09:50:00Z",
+    "wave_age_hours": 0.7842609416666667,
+    "wave_height_ft": 3.60892388451441,
+    "dominant_period_sec": null,
     "average_period_sec": 6.6,
-    "mean_wave_direction_deg_true": 259.0
+    "mean_wave_direction_deg_true": 264.0
   },
   "sources": {
     "hf_radar": {
