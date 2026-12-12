@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-12T02:52:28Z",
+  "generated_at_utc": "2026-12-12T18:09:22Z",
   "operational_use": false,
   "scope": "Santa Barbara / U.S. West Coast research prototype",
   "query_point": {
@@ -8,12 +8,23 @@
     "lon": -119.842
   },
   "surface_current": {
-    "provider": "NOAA/IOOS HF Radar Network",
+    "provider": "NOAA CoastWatch ERDDAP fallback",
     "dataset": "US West Coast hourly 2 km near-real-time HF-radar surface currents",
+    "query_url": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/ucsdHfrW2.csv?water_u[(last)][(34.24600)][(-119.84200)],water_v[(last)][(34.24600)][(-119.84200)],number_of_sites[(last)][(34.24600)][(-119.84200)],number_of_radials[(last)][(34.24600)][(-119.84200)],hdop[(last)][(34.24600)][(-119.84200)]",
     "catalog_url": "https://dods.ndbc.noaa.gov/thredds/catalog/hfradar.html?dataset=hfradar_uswc_2km",
-    "usable": false,
-    "quality": "ERROR",
-    "error": "NOAA/NDBC THREDDS NCSS: HTTPError: HTTP Error 400: 400 | NOAA CoastWatch ERDDAP fallback: HTTPError: HTTP Error 403: "
+    "usable": true,
+    "quality": "CURRENT",
+    "observation_time_utc": "2026-12-12T13:00:00Z",
+    "age_hours": 5.156294344444445,
+    "grid_lat": 34.24156,
+    "grid_lon": -119.84499,
+    "u_mps": -0.3,
+    "v_mps": -0.07,
+    "speed_kts": 0.5988176941975993,
+    "toward_deg_true": 256.86597769360367,
+    "number_of_sites": 5,
+    "number_of_radials": 71,
+    "hdop": 0.24
   },
   "wind_wave": {
     "provider": "NOAA National Data Buoy Center",
@@ -25,14 +36,14 @@
     "query_url": "https://www.ndbc.noaa.gov/data/realtime2/46053.txt",
     "usable": true,
     "quality": "CURRENT",
-    "observation_time_utc": "2026-12-12T02:30:00Z",
-    "age_hours": 0.37471961833333334,
-    "wind_from_deg_true": 310.0,
-    "wind_speed_mps": 6.0,
-    "wind_speed_kts": 11.663066954643629,
-    "wind_speed_mph": 13.421617752326398,
+    "observation_time_utc": "2026-12-12T17:40:00Z",
+    "age_hours": 0.4896766613888889,
+    "wind_from_deg_true": 60.0,
+    "wind_speed_mps": 4.0,
+    "wind_speed_kts": 7.7753779697624195,
+    "wind_speed_mph": 8.9477451682176,
     "wave_observation_time_utc": "2026-12-10T23:50:00Z",
-    "wave_age_hours": 27.041386288333335,
+    "wave_age_hours": 42.32300999722222,
     "wave_height_ft": 6.5616797900262,
     "dominant_period_sec": 17.0,
     "average_period_sec": 10.8,
@@ -49,7 +60,6 @@
     }
   },
   "warning": "Environmental source ages must be checked. This prototype is not Coast Guard SAROPS and is not approved for operational SAR decisions.",
-  "drift_model_ready": false,
-  "drift_model_status": "DEGRADED_ENVIRONMENT_SOURCE",
-  "drift_model_block_reason": "Fresh usable surface-current vector unavailable; no new drift estimate generated."
+  "drift_model_ready": true,
+  "drift_model_status": "READY"
 }
