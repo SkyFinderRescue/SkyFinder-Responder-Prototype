@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-26T14:17:07Z",
+  "generated_at_utc": "2026-12-26T18:53:01Z",
   "operational_use": false,
   "scope": "Santa Barbara / U.S. West Coast research prototype",
   "query_point": {
@@ -13,7 +13,7 @@
     "catalog_url": "https://dods.ndbc.noaa.gov/thredds/catalog/hfradar.html?dataset=hfradar_uswc_2km",
     "usable": false,
     "quality": "ERROR",
-    "error": "NOAA/NDBC THREDDS NCSS: HTTPError: HTTP Error 400: 400 | NOAA CoastWatch ERDDAP fallback: HTTPError: HTTP Error 404: "
+    "error": "NOAA/NDBC THREDDS NCSS: HTTPError: HTTP Error 400: 400 | NOAA CoastWatch ERDDAP fallback: HTTPError: HTTP Error 403: "
   },
   "wind_wave": {
     "provider": "NOAA National Data Buoy Center",
@@ -25,14 +25,14 @@
     "query_url": "https://www.ndbc.noaa.gov/data/realtime2/46053.txt",
     "usable": true,
     "quality": "CURRENT",
-    "observation_time_utc": "2026-12-26T13:50:00Z",
-    "age_hours": 0.45196235944444446,
-    "wind_from_deg_true": 110.0,
+    "observation_time_utc": "2026-12-26T18:20:00Z",
+    "age_hours": 0.5505452188888889,
+    "wind_from_deg_true": 150.0,
     "wind_speed_mps": 1.0,
     "wind_speed_kts": 1.9438444924406049,
     "wind_speed_mph": 2.2369362920544,
     "wave_observation_time_utc": "2026-12-21T23:50:00Z",
-    "wave_age_hours": 110.45196236333332,
+    "wave_age_hours": 115.05054522277777,
     "wave_height_ft": 7.545931758530129,
     "dominant_period_sec": 8.0,
     "average_period_sec": 5.7,
